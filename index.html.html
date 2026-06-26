@@ -1,0 +1,1087 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Website Resmi SMA King Restu - Membangun generasi cerdas, kreatif, dan berkarakter. PPDB Online, jadwal pelajaran, profil sekolah, dan program peminatan unggulan.">
+  <title>SMA King Restu | Membangun Generasi Cerdas, Kreatif, & Berkarakter</title>
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       LOADING SCREEN (PRELOADER)
+       ========================================================================== -->
+  <div id="preloader">
+    <div class="loader-logo">
+      <i class="fas fa-graduation-cap"></i>
+      <span>SMA King <span style="color: var(--accent-color);">Restu</span></span>
+    </div>
+    <div class="loader-spinner-container">
+      <div class="loader-spinner"></div>
+      <div class="loader-spinner-inner"></div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       HEADER & NAVBAR
+       ========================================================================== -->
+  <header>
+    <div class="nav-container container">
+      <a href="#home" class="logo">
+        <i class="fas fa-graduation-cap"></i>
+        <div class="logo-text">SMA King <span>Restu</span></div>
+      </a>
+      
+      <!-- Nav Menu -->
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#home" class="nav-link active">Beranda</a></li>
+        <li><a href="#profile" class="nav-link">Profil</a></li>
+        <li><a href="#majors" class="nav-link">Jurusan</a></li>
+        <li><a href="#news" class="nav-link">Berita</a></li>
+        <li><a href="#gallery" class="nav-link">Galeri</a></li>
+        <li><a href="#schedule" class="nav-link">Jadwal</a></li>
+        <li><a href="#ppdb" class="nav-link">PPDB</a></li>
+        <li><a href="#contact" class="nav-link">Kontak</a></li>
+      </ul>
+      
+      <!-- Actions -->
+      <div class="nav-actions">
+        <!-- Theme Toggle -->
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Theme">
+          <i class="fas fa-moon"></i>
+          <i class="fas fa-sun"></i>
+        </button>
+        <!-- Login CTA -->
+        <a href="login.html" class="btn btn-primary" style="padding: 0.6rem 1.4rem; font-size: 0.9rem;">
+          <i class="fas fa-sign-in-alt"></i> Masuk
+        </a>
+      </div>
+      
+      <!-- Mobile Toggle -->
+      <div class="mobile-toggle" id="mobile-toggle">
+        <i class="fas fa-bars"></i>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       HERO SECTION
+       ========================================================================== -->
+  <section id="home" class="hero">
+    <div class="shape shape-1"></div>
+    <div class="shape shape-2"></div>
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-tag">SMA Rujukan Nasional</div>
+        <h1>Masa Depan Digital Dimulai di <span>Sini.</span></h1>
+        <p class="hero-slogan">"Membangun generasi cerdas, kreatif, dan berkarakter di era teknologi digital modern."</p>
+        <p style="margin-bottom: 2rem; color: rgba(255,255,255,0.7); max-width: 580px;">Kami berkomitmen menyelenggarakan pendidikan vokasi berbasis kompetensi industri global, menghasilkan lulusan siap kerja, wirausaha mandiri, dan berdaya saing tinggi.</p>
+        <div class="hero-btn-group">
+          <a href="#ppdb" class="btn btn-gold"><i class="fas fa-user-plus"></i> Daftar PPDB Online</a>
+          <a href="#profile" class="btn btn-secondary" style="border-color: #FFFFFF; color: #FFFFFF;"><i class="fas fa-info-circle"></i> Lihat Profil</a>
+        </div>
+      </div>
+      <div class="hero-img-box">
+        <div class="hero-card">
+          <div class="hero-card-badge">PPDB TA 2026/2027</div>
+          <h3>Alur Pendaftaran Cepat</h3>
+          <ul class="hero-card-list">
+            <li><i class="fas fa-check-circle"></i> 1. Isi Formulir PPDB Online</li>
+            <li><i class="fas fa-check-circle"></i> 2. Unggah Dokumen Rapor & KK</li>
+            <li><i class="fas fa-check-circle"></i> 3. Ujian Minat & Bakat Online</li>
+            <li><i class="fas fa-check-circle"></i> 4. Pengumuman & Daftar Ulang</li>
+          </ul>
+          <a href="#ppdb" class="btn btn-primary" style="width: 100%;">Daftar Sekarang <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       STATISTIK SECTION (STATS COUNTER)
+       ========================================================================== */ -->
+  <section id="stats" class="stats">
+    <div class="container stats-grid">
+      <!-- Card 1 -->
+      <div class="stat-card glass reveal">
+        <div class="stat-icon"><i class="fas fa-users"></i></div>
+        <div class="stat-number" data-target="1250" data-suffix="+">0</div>
+        <div class="stat-label">Siswa Aktif</div>
+      </div>
+      <!-- Card 2 -->
+      <div class="stat-card glass reveal">
+        <div class="stat-icon"><i class="fas fa-chalkboard-teacher"></i></div>
+        <div class="stat-number" data-target="85" data-suffix="+">0</div>
+        <div class="stat-label">Guru & Instruktur</div>
+      </div>
+      <!-- Card 3 -->
+      <div class="stat-card glass reveal">
+        <div class="stat-icon"><i class="fas fa-trophy"></i></div>
+        <div class="stat-number" data-target="120" data-suffix="+">0</div>
+        <div class="stat-label">Prestasi Nasional</div>
+      </div>
+      <!-- Card 4 -->
+      <div class="stat-card glass reveal">
+        <div class="stat-icon"><i class="fas fa-handshake"></i></div>
+        <div class="stat-number" data-target="45" data-suffix="+">0</div>
+        <div class="stat-label">Mitra Industri (MoU)</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       PROFIL SEKOLAH SECTION (TAB SYSTEM)
+       ========================================================================== -->
+  <section id="profile" class="section">
+    <div class="container">
+      <div class="section-title reveal">
+        <h2>Profil Sekolah</h2>
+        <p>Kenali SMA King Restu lebih dekat mulai dari visi, sambutan, hingga pencapaian membanggakan.</p>
+      </div>
+
+      <!-- Tab Navigation -->
+      <div class="tab-nav reveal">
+        <div class="tab-btn active" data-tab="sambutan">Sambutan</div>
+        <div class="tab-btn" data-tab="visi-misi">Visi & Misi</div>
+        <div class="tab-btn" data-tab="sejarah-struktur">Sejarah & Bagan</div>
+        <div class="tab-btn" data-tab="prestasi">Prestasi</div>
+      </div>
+
+      <!-- Tab Content 1: Sambutan -->
+      <div id="sambutan" class="tab-content-panel active">
+        <div class="profile-grid">
+          <div class="sambutan-box reveal reveal-left">
+            <div class="sambutan-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=600&auto=format&fit=crop" alt="Kepala Sekolah SMA King Restu">
+              <div class="sambutan-badge">
+                <h4>Dr. H. Budi Santoso, M.Kom.</h4>
+                <p>Kepala Sekolah</p>
+              </div>
+            </div>
+            <div class="deco-rect"></div>
+          </div>
+          <div class="sambutan-text reveal reveal-right">
+            <h3>Selamat Datang di Portal Pembelajaran Masa Depan</h3>
+            <p class="sambutan-quote">"Di SMA King Restu, kami percaya teknologi adalah alat, tetapi karakter adalah kemudi yang menuntun generasi penerus mencapai kesuksesan sejati."</p>
+            <p class="sambutan-body">Assalamu'alaikum Wr. Wb. Salam sejahtera untuk kita semua. Selamat datang di website resmi SMA King Restu. Era globalisasi menuntut kita untuk adaptif terhadap perubahan teknologi yang sangat masif. Di sini, kami tidak hanya membekali peserta didik dengan hard skills bidang digital terkini, namun juga memperkuat soft skills berupa integritas, kreativitas, dan kolaborasi.</p>
+            <p class="sambutan-body">Kami menghadirkan ekosistem sekolah pintar (smart school) yang mendorong inovasi tanpa batas. Kami mengundang putra-putri terbaik bangsa untuk bergabung bersama kami membentuk peradaban digital Indonesia yang gemilang.</p>
+            <a href="#ppdb" class="btn btn-primary">Gabung Bersama Kami <i class="fas fa-chevron-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab Content 2: Visi Misi -->
+      <div id="visi-misi" class="tab-content-panel">
+        <div class="visi-box card glass reveal" style="margin-bottom: 4rem;">
+          <div class="visi-icon"><i class="fas fa-bullseye"></i></div>
+          <h3>VISI</h3>
+          <p class="visi-quote">"Menjadi sekolah menengah atas unggulan yang menghasilkan lulusan cerdas, kreatif, berkarakter, dan berdaya saing global pada tahun 2030."</p>
+        </div>
+        
+        <h3 style="text-align: center; margin-bottom: 2rem; font-family: var(--font-heading);" class="reveal">MISI SEKOLAH</h3>
+        <ul class="misi-list">
+          <li class="misi-item reveal">
+            <div class="misi-num">01</div>
+            <div class="misi-text">
+              <h4>Kurikulum Berstandar Industri</h4>
+              <p>Menyelenggarakan proses pembelajaran berbasis proyek (Project-Based Learning) yang diselaraskan dengan kebutuhan industri skala global.</p>
+            </div>
+          </li>
+          <li class="misi-item reveal">
+            <div class="misi-num">02</div>
+            <div class="misi-text">
+              <h4>Ekosistem Inovatif</h4>
+              <p>Menyediakan sarana laboratorium dan infrastruktur digital modern untuk merangsang kreativitas dan riset teknologi terapan siswa.</p>
+            </div>
+          </li>
+          <li class="misi-item reveal">
+            <div class="misi-num">03</div>
+            <div class="misi-text">
+              <h4>Karakter & Etika Digital</h4>
+              <p>Membentuk karakter luhur berlandaskan nilai ketuhanan, gotong royong, kebhinekaan global, serta pemahaman etika di ruang digital.</p>
+            </div>
+          </li>
+          <li class="misi-item reveal">
+            <div class="misi-num">04</div>
+            <div class="misi-text">
+              <h4>Kewirausahaan Mandiri</h4>
+              <p>Menumbuhkan jiwa technopreneurship sejak dini melalui program inkubasi bisnis sekolah dan kemitraan startup digital.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Tab Content 3: Sejarah & Struktur Organisasi -->
+      <div id="sejarah-struktur" class="tab-content-panel">
+        <div class="profile-grid" style="margin-bottom: 5rem;">
+          <div class="reveal reveal-left">
+            <h3 style="margin-bottom: 1.5rem; color: var(--secondary-color);">Sejarah Pendirian</h3>
+            <p style="color: var(--text-muted); margin-bottom: 1rem;">SMA King Restu didirikan pada tahun 2018 di bawah naungan Yayasan King Restu untuk menjawab tingginya kebutuhan pendidikan berkualitas yang mengintegrasikan IPTEK dan pembentukan karakter unggul di Indonesia.</p>
+            <p style="color: var(--text-muted); margin-bottom: 1rem;">Dimulai dengan hanya beberapa kelas awal, sekolah ini bertransformasi dengan cepat berkat kolaborasi erat bersama berbagai universitas ternama dan industri digital. Pada tahun 2023, SMA King Restu secara resmi dinobatkan sebagai salah satu sekolah rujukan nasional di bidang literasi digital.</p>
+            <p style="color: var(--text-muted);">Hingga saat ini, ribuan alumni kami telah melanjutkan studi di PTN/PTS terbaik serta berkiprah di kancah nasional maupun internasional.</p>
+          </div>
+          <div class="reveal reveal-right">
+            <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?q=80&w=600&auto=format&fit=crop" alt="Gedung Kampus SMA King Restu" style="border-radius: var(--border-radius); box-shadow: var(--shadow-md);">
+          </div>
+        </div>
+
+        <h3 style="text-align: center; margin-bottom: 3rem; font-family: var(--font-heading);" class="reveal">STRUKTUR ORGANISASI SEKOLAH</h3>
+        <div class="org-chart reveal">
+          <!-- Kepala Sekolah -->
+          <div class="org-root">
+            <div class="org-node">
+              <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=150&auto=format&fit=crop" alt="Kepala Sekolah">
+              <div class="org-title">Dr. H. Budi Santoso, M.Kom.</div>
+              <div class="org-role">Kepala Sekolah</div>
+            </div>
+          </div>
+          
+          <!-- Jajaran Waka -->
+          <div class="org-row">
+            <div class="org-connector"></div>
+            <!-- Waka Kurikulum -->
+            <div class="org-node">
+              <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=150&auto=format&fit=crop" alt="Waka Kurikulum">
+              <div class="org-title">Lina Marlina, M.Pd.</div>
+              <div class="org-role">Waka Kurikulum</div>
+            </div>
+            <!-- Waka Kesiswaan -->
+            <div class="org-node">
+              <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=150&auto=format&fit=crop" alt="Waka Kesiswaan">
+              <div class="org-title">Ahmad Sofyan, S.Pd.</div>
+              <div class="org-role">Waka Kesiswaan</div>
+            </div>
+            <!-- Waka Hubungan Industri -->
+            <div class="org-node">
+              <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=150&auto=format&fit=crop" alt="Waka Hubin">
+              <div class="org-title">Ir. Hermawan, M.T.</div>
+              <div class="org-role">Waka Hubin & Humas</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab Content 4: Prestasi -->
+      <div id="prestasi" class="tab-content-panel">
+        <div class="prestasi-grid">
+          <!-- Card 1 -->
+          <div class="prestasi-card reveal">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=600&auto=format&fit=crop" alt="LKS Cloud Computing">
+            <div class="prestasi-overlay">
+              <span class="prestasi-badge">Juara 1</span>
+              <h4>LKS Cloud Computing 2026</h4>
+              <p>Meraih medali emas Lomba Kompetensi Siswa (LKS) tingkat nasional.</p>
+            </div>
+          </div>
+          <!-- Card 2 -->
+          <div class="prestasi-card reveal">
+            <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?q=80&w=600&auto=format&fit=crop" alt="Hackathon">
+            <div class="prestasi-overlay">
+              <span class="prestasi-badge">Juara 2</span>
+              <h4>UI/UX Design National Hackathon</h4>
+              <p>Penghargaan nasional inovasi desain UI/UX aplikasi layanan publik.</p>
+            </div>
+          </div>
+          <!-- Card 3 -->
+          <div class="prestasi-card reveal">
+            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=600&auto=format&fit=crop" alt="Film Pendek">
+            <div class="prestasi-overlay">
+              <span class="prestasi-badge">Juara Terfavorit</span>
+              <h4>Festival Film Animasi Pelajar</h4>
+              <p>Mendapat penghargaan kategori animasi 3D terfavorit tingkat nasional.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       PROGRAM STUDI / JURUSAN SECTION
+       ========================================================================== -->
+  <section id="majors" class="section" style="background-color: rgba(30, 64, 175, 0.02);">
+    <div class="container">
+      <div class="section-title reveal">
+        <h2>Program Peminatan</h2>
+        <p>SMA King Restu menyelenggarakan empat program peminatan unggulan yang membekali siswa menuju pendidikan tinggi dan industri digital.</p>
+      </div>
+
+      <div class="jurusan-grid">
+        <!-- Jurusan 1: PPLG -->
+        <div class="jurusan-card reveal">
+          <div class="jurusan-card-inner">
+            <div class="jurusan-front">
+              <div class="jurusan-img">
+                <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=400&auto=format&fit=crop" alt="Jurusan PPLG">
+                <div class="jurusan-front-icon"><i class="fas fa-code"></i></div>
+              </div>
+              <div class="jurusan-front-body">
+                <h3>PPLG</h3>
+                <p>Pengembangan Perangkat Lunak dan Gim</p>
+              </div>
+            </div>
+            <div class="jurusan-back">
+              <h3>PPLG</h3>
+              <p>Mempelajari rekayasa perangkat lunak, pemrograman web, mobile apps, database, cloud computing, serta pembuatan gim interaktif.</p>
+              <ul class="jurusan-detail-list">
+                <li><i class="fas fa-check"></i> Web & Mobile Dev</li>
+                <li><i class="fas fa-check"></i> Cloud & Server IoT</li>
+                <li><i class="fas fa-check"></i> Game Development</li>
+              </ul>
+              <a href="#ppdb" class="btn btn-gold btn-sm">Daftar Jurusan</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Jurusan 2: TJKT -->
+        <div class="jurusan-card reveal">
+          <div class="jurusan-card-inner">
+            <div class="jurusan-front">
+              <div class="jurusan-img">
+                <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?q=80&w=400&auto=format&fit=crop" alt="Jurusan TJKT">
+                <div class="jurusan-front-icon"><i class="fas fa-network-wired"></i></div>
+              </div>
+              <div class="jurusan-front-body">
+                <h3>TJKT</h3>
+                <p>Teknik Jaringan Komputer & Telekomunikasi</p>
+              </div>
+            </div>
+            <div class="jurusan-back">
+              <h3>TJKT</h3>
+              <p>Mempelajari desain infrastruktur jaringan komputer, cyber security, administrasi server Linux/Windows, serat optik, dan 5G telekomunikasi.</p>
+              <ul class="jurusan-detail-list">
+                <li><i class="fas fa-check"></i> Routing & Switching</li>
+                <li><i class="fas fa-check"></i> Cyber Security</li>
+                <li><i class="fas fa-check"></i> Cloud Administrator</li>
+              </ul>
+              <a href="#ppdb" class="btn btn-gold btn-sm">Daftar Jurusan</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Jurusan 3: DKV -->
+        <div class="jurusan-card reveal">
+          <div class="jurusan-card-inner">
+            <div class="jurusan-front">
+              <div class="jurusan-img">
+                <img src="https://images.unsplash.com/photo-1561070791-26c113006238?q=80&w=400&auto=format&fit=crop" alt="Jurusan DKV">
+                <div class="jurusan-front-icon"><i class="fas fa-palette"></i></div>
+              </div>
+              <div class="jurusan-front-body">
+                <h3>DKV</h3>
+                <p>Desain Komunikasi Visual</p>
+              </div>
+            </div>
+            <div class="jurusan-back">
+              <h3>DKV</h3>
+              <p>Mempelajari dasar desain grafis, branding, UI/UX, ilustrasi digital, fotografi komersial, videografi, dan editing multimedia kreatif.</p>
+              <ul class="jurusan-detail-list">
+                <li><i class="fas fa-check"></i> Graphic Design</li>
+                <li><i class="fas fa-check"></i> UI/UX & Web Design</li>
+                <li><i class="fas fa-check"></i> Video & Photography</li>
+              </ul>
+              <a href="#ppdb" class="btn btn-gold btn-sm">Daftar Jurusan</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Jurusan 4: Animasi -->
+        <div class="jurusan-card reveal">
+          <div class="jurusan-card-inner">
+            <div class="jurusan-front">
+              <div class="jurusan-img">
+                <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=400&auto=format&fit=crop" alt="Jurusan Animasi">
+                <div class="jurusan-front-icon"><i class="fas fa-film"></i></div>
+              </div>
+              <div class="jurusan-front-body">
+                <h3>Animasi</h3>
+                <p>Kreatif Animasi 2D & 3D</p>
+              </div>
+            </div>
+            <div class="jurusan-back">
+              <h3>Animasi</h3>
+              <p>Mempelajari teknik menggambar karakter, storyboard, modeling objek 3D, rigging, rendering, video editing, dan efek khusus (VFX).</p>
+              <ul class="jurusan-detail-list">
+                <li><i class="fas fa-check"></i> 2D & 3D Animation</li>
+                <li><i class="fas fa-check"></i> 3D Asset Modeling</li>
+                <li><i class="fas fa-check"></i> Motion Graphics</li>
+              </ul>
+              <a href="#ppdb" class="btn btn-gold btn-sm">Daftar Jurusan</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       BERITA DAN PENGUMUMAN SECTION
+       ========================================================================== -->
+  <section id="news" class="section">
+    <div class="container">
+      <div class="section-title reveal">
+        <h2>Kabar & Pengumuman</h2>
+        <p>Ikuti perkembangan terbaru mengenai agenda sekolah, rilis pengumuman resmi, dan prestasi gemilang warga sekolah.</p>
+      </div>
+
+      <!-- Controls: Search & Category -->
+      <div class="news-controls reveal">
+        <div class="news-search-box">
+          <i class="fas fa-search"></i>
+          <input type="text" id="news-search" placeholder="Cari berita atau pengumuman...">
+        </div>
+        <div class="news-filters">
+          <button class="filter-btn active" data-filter="all">Semua</button>
+          <button class="filter-btn" data-filter="Prestasi">Prestasi</button>
+          <button class="filter-btn" data-filter="Pengumuman">Pengumuman</button>
+          <button class="filter-btn" data-filter="Kegiatan">Kegiatan</button>
+        </div>
+      </div>
+
+      <!-- News Grid -->
+      <div class="news-grid">
+        <!-- Card 1 -->
+        <div class="card news-card reveal" data-category="Prestasi">
+          <div class="news-card-img">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=500&auto=format&fit=crop" alt="Royhan Fikri LKS Cloud Computing">
+            <span class="news-category-badge">Prestasi</span>
+          </div>
+          <div class="news-card-body">
+            <div class="news-meta">
+              <span><i class="far fa-calendar-alt"></i> 25 Juni 2026</span>
+              <span><i class="far fa-user"></i> Humas</span>
+            </div>
+            <h3>SMA King Restu Raih Juara 1 LKS Cloud Computing Tingkat Nasional 2026</h3>
+            <p>Siswa jurusan Pengembangan Perangkat Lunak dan Gim (PPLG) atas nama Royhan Fikri sukses mengungguli puluhan perwakilan daerah di tingkat nasional...</p>
+            <a href="#" class="btn-text btn-read-more" data-news-id="news-1">Baca Selengkapnya <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card news-card reveal" data-category="Pengumuman">
+          <div class="news-card-img">
+            <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?q=80&w=500&auto=format&fit=crop" alt="Penerimaan PPDB">
+            <span class="news-category-badge" style="background-color: var(--accent-hover);">Pengumuman</span>
+          </div>
+          <div class="news-card-body">
+            <div class="news-meta">
+              <span><i class="far fa-calendar-alt"></i> 10 Juni 2026</span>
+              <span><i class="far fa-user"></i> Panitia PPDB</span>
+            </div>
+            <h3>Pendaftaran Peserta Didik Baru (PPDB) Tahun Ajaran 2026/2027 Resmi Dibuka</h3>
+            <p>Pendaftaran secara daring gelombang 1 resmi dibuka. Tersedia kuota khusus untuk empat kompetensi keahlian favorit berbasis digital talent...</p>
+            <a href="#" class="btn-text btn-read-more" data-news-id="news-2">Baca Selengkapnya <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card news-card reveal" data-category="Kegiatan">
+          <div class="news-card-img">
+            <img src="https://images.unsplash.com/photo-1515187029135-18ee286d815b?q=80&w=500&auto=format&fit=crop" alt="Kunjungan Industri MoU">
+            <span class="news-category-badge" style="background-color: #10B981;">Kegiatan</span>
+          </div>
+          <div class="news-card-body">
+            <div class="news-meta">
+              <span><i class="far fa-calendar-alt"></i> 02 Juni 2026</span>
+              <span><i class="far fa-user"></i> Kemitraan</span>
+            </div>
+            <h3>Kunjungan Industri & Kerja Sama MoU dengan Perusahaan Unicorn Global</h3>
+            <p>Implementasi kurikulum link and match diwujudkan lewat penandatanganan kerja sama magang (PKL) bersertifikasi internasional dan penyaluran kerja...</p>
+            <a href="#" class="btn-text btn-read-more" data-news-id="news-3">Baca Selengkapnya <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News Detail Modal Overlay -->
+  <div id="news-modal" class="modal">
+    <div class="modal-content">
+      <div class="modal-close" id="modal-close"><i class="fas fa-times"></i></div>
+      <div class="modal-header-img">
+        <img src="" alt="Detail Berita">
+        <span class="news-category-badge" style="position: absolute; bottom: 20px; left: 20px; top: auto;">Kategori</span>
+      </div>
+      <div class="modal-body-content">
+        <div class="news-meta modal-date">
+          <i class="far fa-calendar-alt"></i> Tanggal
+        </div>
+        <h2>Judul Berita Lengkap</h2>
+        <div class="modal-body-text">
+          <!-- Text dimasukkan via JS -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       GALERI KEGIATAN SECTION (LIGHTBOX FILTERS)
+       ========================================================================== -->
+  <section id="gallery" class="section" style="background-color: rgba(30, 64, 175, 0.02);">
+    <div class="container">
+      <div class="section-title reveal">
+        <h2>Galeri Kegiatan</h2>
+        <p>Melihat visualisasi kehidupan kampus, suasana praktik di laboratorium modern, dan kemeriahan event sekolah.</p>
+      </div>
+
+      <!-- Filters -->
+      <div class="news-filters reveal" style="justify-content: center; margin-bottom: 3rem;">
+        <button class="filter-btn active" data-filter="all">Semua</button>
+        <button class="filter-btn" data-filter="akademik">Praktik Lab</button>
+        <button class="filter-btn" data-filter="ekskul">Ekstrakurikuler</button>
+        <button class="filter-btn" data-filter="event">Event & Lomba</button>
+      </div>
+
+      <!-- Gallery Grid -->
+      <div class="gallery-grid">
+        <!-- Photo 1 -->
+        <div class="gallery-card reveal" data-category="akademik">
+          <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?q=80&w=600&auto=format&fit=crop" alt="Praktik IoT Lab">
+          <div class="gallery-card-hover">
+            <i class="fas fa-search-plus"></i>
+            <h4>Praktik Lab Komputer</h4>
+            <p>Kegiatan coding siswa kelas XII PPLG.</p>
+          </div>
+        </div>
+        <!-- Photo 2 -->
+        <div class="gallery-card reveal" data-category="ekskul">
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?q=80&w=600&auto=format&fit=crop" alt="Ekskul Robotik">
+          <div class="gallery-card-hover">
+            <i class="fas fa-search-plus"></i>
+            <h4>Ekskul E-Sports & Tech</h4>
+            <p>Latihan tim robotik dan game dev.</p>
+          </div>
+        </div>
+        <!-- Photo 3 -->
+        <div class="gallery-card reveal" data-category="event">
+          <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?q=80&w=600&auto=format&fit=crop" alt="Seminar Industri">
+          <div class="gallery-card-hover">
+            <i class="fas fa-search-plus"></i>
+            <h4>Seminar Industri Vokasi</h4>
+            <p>Kuliah umum pemateri dari Google Indonesia.</p>
+          </div>
+        </div>
+        <!-- Photo 4 -->
+        <div class="gallery-card reveal" data-category="akademik">
+          <img src="https://images.unsplash.com/photo-1562774053-701939374585?q=80&w=600&auto=format&fit=crop" alt="DKV Design Lab">
+          <div class="gallery-card-hover">
+            <i class="fas fa-search-plus"></i>
+            <h4>Lab Desain & Wacom</h4>
+            <p>Siswa DKV membuat sketsa aset karakter.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Lightbox Modal -->
+  <div id="lightbox" class="lightbox">
+    <span class="lightbox-close"><i class="fas fa-times"></i></span>
+    <span class="lightbox-btn lightbox-prev"><i class="fas fa-chevron-left"></i></span>
+    <div class="lightbox-content">
+      <img src="" alt="View Image">
+      <div class="lightbox-caption">Deskripsi gambar</div>
+    </div>
+    <span class="lightbox-btn lightbox-next"><i class="fas fa-chevron-right"></i></span>
+  </div>
+
+  <!-- ==========================================================================
+       JADWAL PELAJARAN SECTION
+       ========================================================================== -->
+  <section id="schedule" class="section">
+    <div class="container">
+      <div class="section-title reveal">
+        <h2>Jadwal Pelajaran</h2>
+        <p>Pantau dan kelola jadwal kelas Anda melalui sistem filter responsif yang diperbarui secara real-time.</p>
+      </div>
+
+      <!-- Select Controls -->
+      <div class="schedule-controls reveal">
+        <div class="schedule-select-box">
+          <label for="class-filter"><i class="fas fa-chalkboard"></i> Kelas:</label>
+          <select id="class-filter">
+            <option value="all">Semua Kelas</option>
+            <option value="X-PPLG">X PPLG (Digital)</option>
+            <option value="XI-DKV">XI DKV (Visual)</option>
+            <option value="XII-TJKT">XII TJKT (Jaringan)</option>
+          </select>
+        </div>
+
+        <div class="schedule-select-box">
+          <label for="day-filter"><i class="far fa-calendar-alt"></i> Hari:</label>
+          <select id="day-filter">
+            <option value="all">Semua Hari</option>
+            <option value="Senin">Senin</option>
+            <option value="Selasa">Selasa</option>
+            <option value="Rabu">Rabu</option>
+            <option value="Kamis">Kamis</option>
+            <option value="Jumat">Jumat</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Schedule Table -->
+      <div class="schedule-table-container reveal">
+        <table class="schedule-table">
+          <thead>
+            <tr>
+              <th>Waktu</th>
+              <th>Kelas</th>
+              <th>Mata Pelajaran</th>
+              <th>Guru Pengampu</th>
+              <th>Ruang Lab</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- Senin -->
+            <tr class="schedule-row" data-class="X-PPLG" data-day="Senin">
+              <td class="schedule-time">07.30 - 09.30</td>
+              <td>X PPLG</td>
+              <td class="schedule-subject">Pemrograman Dasar (HTML/CSS)</td>
+              <td class="schedule-teacher">Rian Permana, S.Kom.</td>
+              <td><span class="schedule-room">Lab Coding 1</span></td>
+            </tr>
+            <tr class="schedule-row" data-class="XI-DKV" data-day="Senin">
+              <td class="schedule-time">09.45 - 12.00</td>
+              <td>XI DKV</td>
+              <td class="schedule-subject">Desain UI/UX & Prototipe</td>
+              <td class="schedule-teacher">Lia Amalia, M.Sn.</td>
+              <td><span class="schedule-room">Lab Wacom 2</span></td>
+            </tr>
+            <!-- Selasa -->
+            <tr class="schedule-row" data-class="XII-TJKT" data-day="Selasa">
+              <td class="schedule-time">07.30 - 10.00</td>
+              <td>XII TJKT</td>
+              <td class="schedule-subject">Keamanan Jaringan & Pentesting</td>
+              <td class="schedule-teacher">Ir. Hermawan, M.T.</td>
+              <td><span class="schedule-room">Lab CISCO Security</span></td>
+            </tr>
+            <!-- Rabu -->
+            <tr class="schedule-row" data-class="X-PPLG" data-day="Rabu">
+              <td class="schedule-time">10.00 - 12.00</td>
+              <td>X PPLG</td>
+              <td class="schedule-subject">Pengenalan Basis Data SQL</td>
+              <td class="schedule-teacher">Rian Permana, S.Kom.</td>
+              <td><span class="schedule-room">Lab Coding 1</span></td>
+            </tr>
+            <tr class="schedule-row" data-class="XI-DKV" data-day="Rabu">
+              <td class="schedule-time">07.30 - 09.45</td>
+              <td>XI DKV</td>
+              <td class="schedule-subject">Ilustrasi & Digital Painting</td>
+              <td class="schedule-teacher">Lia Amalia, M.Sn.</td>
+              <td><span class="schedule-room">Lab Wacom 2</span></td>
+            </tr>
+            <!-- Kamis -->
+            <tr class="schedule-row" data-class="XII-TJKT" data-day="Kamis">
+              <td class="schedule-time">10.15 - 12.00</td>
+              <td>XII TJKT</td>
+              <td class="schedule-subject">Layanan Cloud Computing (AWS)</td>
+              <td class="schedule-teacher">Dr. H. Budi Santoso</td>
+              <td><span class="schedule-room">Lab Server Utama</span></td>
+            </tr>
+            <!-- Jumat -->
+            <tr class="schedule-row" data-class="X-PPLG" data-day="Jumat">
+              <td class="schedule-time">08.00 - 10.30</td>
+              <td>X PPLG</td>
+              <td class="schedule-subject">Algoritma & Pemrograman JS</td>
+              <td class="schedule-teacher">Rian Permana, S.Kom.</td>
+              <td><span class="schedule-room">Lab Coding 2</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       PPDB ONLINE SECTION (MULTI STEP FORM)
+       ========================================================================== -->
+  <section id="ppdb" class="section" style="background-color: rgba(30, 64, 175, 0.02);">
+    <div class="container">
+      <div class="section-title reveal">
+        <h2>PPDB Online TA 2026/2027</h2>
+        <p>Pendaftaran Peserta Didik Baru lebih praktis melalui portal satu pintu. Silakan lengkapi tahapan berikut.</p>
+      </div>
+
+      <div class="ppdb-wrapper glass reveal">
+        <!-- Step Indicators -->
+        <div class="ppdb-steps">
+          <div class="step-indicator active">
+            <div class="step-number">1</div>
+            <div class="step-label">Data Diri</div>
+          </div>
+          <div class="step-indicator">
+            <div class="step-number">2</div>
+            <div class="step-label">Akademik</div>
+          </div>
+          <div class="step-indicator">
+            <div class="step-number">3</div>
+            <div class="step-label">Berkas</div>
+          </div>
+        </div>
+
+        <!-- PPDB FORM -->
+        <form id="ppdb-form" novalidate>
+          
+          <!-- STEP 1: DATA DIRI -->
+          <div class="form-step active">
+            <h3 style="margin-bottom: 1.5rem; color: var(--primary-color);">Langkah 1: Identitas Calon Siswa</h3>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="nama">Nama Lengkap *</label>
+                <input type="text" id="nama" placeholder="Contoh: Muhammad Rafli" required>
+                <span class="error-message">Nama lengkap wajib diisi.</span>
+              </div>
+              <div class="form-group">
+                <label for="nik">NIK (Sesuai KK) *</label>
+                <input type="text" id="nik" placeholder="16 digit nomor NIK" required pattern="\d{16}">
+                <span class="error-message">NIK wajib diisi dengan 16 digit angka.</span>
+              </div>
+              <div class="form-group">
+                <label for="email-ppdb">Alamat Email *</label>
+                <input type="email" id="email-ppdb" placeholder="Contoh: rafli@email.com" required>
+                <span class="error-message">Masukkan alamat email yang valid.</span>
+              </div>
+              <div class="form-group">
+                <label for="phone">Nomor Whatsapp / HP *</label>
+                <input type="tel" id="phone" placeholder="Contoh: 081234567890" required>
+                <span class="error-message">Nomor Whatsapp wajib diisi (minimal 9 digit).</span>
+              </div>
+              <div class="form-group full-width">
+                <label for="alamat">Alamat Domisili Lengkap *</label>
+                <textarea id="alamat" rows="3" placeholder="Nama jalan, RT/RW, Kecamatan, Kota/Kabupaten" required></textarea>
+                <span class="error-message">Alamat domisili wajib diisi.</span>
+              </div>
+            </div>
+            <div class="form-buttons">
+              <div></div> <!-- Spacing -->
+              <button type="button" class="btn btn-primary btn-next-step">Lanjut <i class="fas fa-arrow-right"></i></button>
+            </div>
+          </div>
+
+          <!-- STEP 2: AKADEMIK & PILIHAN JURUSAN -->
+          <div class="form-step">
+            <h3 style="margin-bottom: 1.5rem; color: var(--primary-color);">Langkah 2: Data Pendidikan & Pilihan Jurusan</h3>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="sekolah-asal">Sekolah Asal (SMP/MTs) *</label>
+                <input type="text" id="sekolah-asal" placeholder="Contoh: SMP Negeri 1 Jakarta" required>
+                <span class="error-message">Nama sekolah asal wajib diisi.</span>
+              </div>
+              <div class="form-group">
+                <label for="nisn">NISN *</label>
+                <input type="text" id="nisn" placeholder="10 digit NISN Nasional" required pattern="\d{10}">
+                <span class="error-message">NISN wajib diisi dengan 10 digit angka.</span>
+              </div>
+              <div class="form-group">
+                <label for="pilihan-1">Pilihan Jurusan 1 *</label>
+                <select id="pilihan-1" required>
+                  <option value="">-- Pilih Jurusan Utama --</option>
+                  <option value="PPLG">PPLG (Pengembangan Perangkat Lunak dan Gim)</option>
+                  <option value="TJKT">TJKT (Teknik Jaringan Komputer & Telekomunikasi)</option>
+                  <option value="DKV">DKV (Desain Komunikasi Visual)</option>
+                  <option value="Animasi">Animasi (2D & 3D)</option>
+                </select>
+                <span class="error-message">Pilih salah satu jurusan prioritas Anda.</span>
+              </div>
+              <div class="form-group">
+                <label for="pilihan-2">Pilihan Jurusan 2 *</label>
+                <select id="pilihan-2" required>
+                  <option value="">-- Pilih Jurusan Cadangan --</option>
+                  <option value="PPLG">PPLG (Pengembangan Perangkat Lunak dan Gim)</option>
+                  <option value="TJKT">TJKT (Teknik Jaringan Komputer & Telekomunikasi)</option>
+                  <option value="DKV">DKV (Desain Komunikasi Visual)</option>
+                  <option value="Animasi">Animasi (2D & 3D)</option>
+                </select>
+                <span class="error-message">Pilih jurusan cadangan yang berbeda.</span>
+              </div>
+            </div>
+            <div class="form-buttons">
+              <button type="button" class="btn btn-secondary btn-prev-step"><i class="fas fa-arrow-left"></i> Kembali</button>
+              <button type="button" class="btn btn-primary btn-next-step">Lanjut <i class="fas fa-arrow-right"></i></button>
+            </div>
+          </div>
+
+          <!-- STEP 3: UPLOAD DOKUMEN -->
+          <div class="form-step">
+            <h3 style="margin-bottom: 1.5rem; color: var(--primary-color);">Langkah 3: Unggah Dokumen Syarat</h3>
+            <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 1.5rem;">Silakan unggah dokumen pendukung dalam format JPG, PNG, atau PDF (Maksimal 2MB per file). Dokumen wajib: Pas Foto Calon Siswa & scan Kartu Keluarga.</p>
+            
+            <div class="form-group">
+              <label>Unggah Berkas Pendaftaran *</label>
+              <div class="upload-area" id="upload-area">
+                <div class="upload-icon"><i class="fas fa-cloud-upload-alt"></i></div>
+                <div class="upload-text">Tarik & lepas file Anda di sini, atau klik untuk memilih file</div>
+                <div class="upload-hint">Mendukung file JPG, PNG, PDF (Maks. 2MB)</div>
+                <input type="file" id="dokumen" multiple style="display: none;" accept="image/jpeg,image/png,application/pdf">
+              </div>
+              <span class="error-message" id="file-upload-error" style="display: none;">Harap unggah minimal satu berkas.</span>
+              
+              <!-- Container preview berkas yang diupload -->
+              <div class="preview-container" id="preview-container"></div>
+            </div>
+
+            <!-- Pernyataan persetujuan -->
+            <div class="form-group" style="margin-top: 1.5rem;">
+              <label class="remember-me" style="font-weight: 500; font-size: 0.85rem;">
+                <input type="checkbox" required> Saya menyatakan bahwa semua data yang diisi dan berkas yang diunggah adalah benar adanya dan siap mengikuti seleksi wawancara online.
+              </label>
+            </div>
+
+            <div class="form-buttons">
+              <button type="button" class="btn btn-secondary btn-prev-step"><i class="fas fa-arrow-left"></i> Kembali</button>
+              <button type="submit" class="btn btn-gold">Kirim Formulir <i class="fas fa-paper-plane"></i></button>
+            </div>
+          </div>
+
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       TESTIMONIAL ALUMNI
+       ========================================================================== -->
+  <section id="testimonials" class="section">
+    <div class="container">
+      <div class="section-title reveal">
+        <h2>Testimoni Alumni</h2>
+        <p>Dengarkan pengalaman nyata alumni kami yang kini telah berkarir di berbagai perusahaan nasional dan startup digital.</p>
+      </div>
+
+      <div class="testimonials-slider reveal">
+        <div class="testimonial-track" id="testimonial-track">
+          <!-- Slide 1 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <i class="fas fa-quote-left testimonial-quote-icon"></i>
+              <img src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?q=80&w=150&auto=format&fit=crop" alt="Alumni 1">
+              <p class="testimonial-body">"Belajar di SMA King Restu adalah keputusan terbaik dalam hidup saya. Fasilitas Lab IT terintegrasi dan adanya program bimbingan langsung dari praktisi industri membuat saya siap bersaing. Begitu lulus, saya langsung diterima di PTN favorit pilihan pertama saya."</p>
+              <div class="testimonial-author">
+                <h4>Aditya Herlambang</h4>
+                <p>Alumni PPLG (Angkatan 2022) - Software Developer</p>
+              </div>
+            </div>
+          </div>
+          <!-- Slide 2 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <i class="fas fa-quote-left testimonial-quote-icon"></i>
+              <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=150&auto=format&fit=crop" alt="Alumni 2">
+              <p class="testimonial-body">"Saya sangat terbantu oleh kurikulum berbasis industri di jurusan DKV. Guru-guru di sini sangat berdedikasi mengajari dari basic tools hingga real projects pembuatan UI/UX design. Portofolio tugas akhir saya di sekolah bahkan berhasil mengantarkan saya mendapat beasiswa penuh kuliah di luar negeri."</p>
+              <div class="testimonial-author">
+                <h4>Siti Rahmawati</h4>
+                <p>Alumni DKV (Angkatan 2023) - UI/UX Designer & Mahasiswa</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Dots Navigation -->
+        <div class="slider-dots" id="slider-dots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       FAQ SECTION (ACCORDION)
+       ========================================================================== -->
+  <section id="faq" class="section" style="background-color: rgba(30, 64, 175, 0.02); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+    <div class="container">
+      <div class="section-title reveal">
+        <h2>Frequently Asked Questions</h2>
+        <p>Temukan jawaban cepat atas pertanyaan umum seputar biaya sekolah, jalur pendaftaran, dan fasilitas pembelajaran.</p>
+      </div>
+
+      <div class="faq-wrapper reveal">
+        <!-- Item 1 -->
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Apakah pendaftaran PPDB dipungut biaya pendaftaran?</span>
+            <i class="fas fa-chevron-down faq-icon"></i>
+          </div>
+          <div class="faq-answer">
+            <p>Tidak. Pendaftaran online PPDB di SMA King Restu sepenuhnya GRATIS. Peserta tidak dipungut biaya apa pun selama proses seleksi administrasi awal.</p>
+          </div>
+        </div>
+        <!-- Item 2 -->
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Apa saja syarat berkas yang perlu disiapkan untuk PPDB?</span>
+            <i class="fas fa-chevron-down faq-icon"></i>
+          </div>
+          <div class="faq-answer">
+            <p>Berkas utama yang perlu Anda siapkan adalah scan pas foto berwarna ukuran 3x4 (format JPG/PNG), scan Kartu Keluarga (KK), dan scan Rapor semester 1 s.d 5 SMP/MTs sederajat.</p>
+          </div>
+        </div>
+        <!-- Item 3 -->
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Apakah ada program magang di luar negeri?</span>
+            <i class="fas fa-chevron-down faq-icon"></i>
+          </div>
+          <div class="faq-answer">
+            <p>Ya. Berkat kerja sama luar negeri dengan beberapa agensi di Jepang, Korea Selatan, dan Singapura, siswa berprestasi yang lolos seleksi bahasa dan kompetensi dapat mengikuti Praktik Kerja Lapangan (PKL) bersertifikasi internasional selama 6 bulan.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       KONTAK & PETA SECTION
+       ========================================================================== -->
+  <section id="contact" class="section">
+    <div class="container contact-grid">
+      <!-- Info Kontak -->
+      <div class="reveal reveal-left">
+        <h3 style="font-size: 2rem; margin-bottom: 1.5rem; color: var(--primary-color);">Hubungi Sekolah Kami</h3>
+        <p style="color: var(--text-muted); margin-bottom: 2.5rem;">Hubungi kami jika ada pertanyaan mengenai sistem pengajaran, konsultasi minat bakat jurusan, atau kerja sama kemitraan industri.</p>
+        
+        <div class="contact-info-cards" style="margin-bottom: 2.5rem;">
+          <!-- Card Alamat -->
+          <div class="contact-info-card card glass">
+            <div class="contact-info-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <div class="contact-info-text">
+              <h4>Alamat Sekolah</h4>
+              <p>Jl. Teknologi Digital No. 101, Kav. 12, Kebayoran Baru, Jakarta Selatan, 12130</p>
+            </div>
+          </div>
+          <!-- Card Telepon -->
+          <div class="contact-info-card card glass">
+            <div class="contact-info-icon"><i class="fas fa-phone-alt"></i></div>
+            <div class="contact-info-text">
+              <h4>Hubungi Kami</h4>
+              <p>+62 21 8900 1234 (Office) | +62 812 9999 8888 (PPDB Line)</p>
+            </div>
+          </div>
+          <!-- Card Email -->
+          <div class="contact-info-card card glass">
+            <div class="contact-info-icon"><i class="fas fa-envelope"></i></div>
+            <div class="contact-info-text">
+              <h4>Kirim Surel</h4>
+              <p>info@smakingrestu.sch.id | ppdb@smakingrestu.sch.id</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Google Map Iframe -->
+        <div class="map-container reveal">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15865.176465434685!2d106.79707255!3d-6.2248888!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f14d30075677%3A0x3f5454b0a33cb7e1!2sGedung%20Cyber%202!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Peta Lokasi SMA King Restu"></iframe>
+        </div>
+      </div>
+
+      <!-- Form Kirim Pesan -->
+      <div class="reveal reveal-right">
+        <form id="contact-form" class="contact-form card glass" novalidate>
+          <h3>Kirim Pesan Langsung</h3>
+          <div class="form-grid single-column">
+            <div class="form-group">
+              <label for="contact-name">Nama Anda *</label>
+              <input type="text" id="contact-name" placeholder="Masukkan nama lengkap Anda" required>
+              <span class="error-message">Nama lengkap wajib diisi.</span>
+            </div>
+            <div class="form-group">
+              <label for="contact-email">Email Anda *</label>
+              <input type="email" id="contact-email" placeholder="Masukkan alamat email Anda" required>
+              <span class="error-message">Masukkan alamat email yang valid.</span>
+            </div>
+            <div class="form-group">
+              <label for="contact-subject">Subjek Pesan *</label>
+              <input type="text" id="contact-subject" placeholder="Contoh: Pertanyaan biaya PPDB" required>
+              <span class="error-message">Subjek pesan wajib diisi.</span>
+            </div>
+            <div class="form-group">
+              <label for="contact-message">Isi Pesan Anda *</label>
+              <textarea id="contact-message" rows="5" placeholder="Tuliskan pertanyaan secara detail..." required></textarea>
+              <span class="error-message">Isi pesan wajib diisi.</span>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 1.5rem;">Kirim Pesan <i class="fas fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       FOOTER SECTION
+       ========================================================================== -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Kolom 1: About -->
+        <div class="footer-col footer-about">
+          <div class="footer-logo">
+            <i class="fas fa-graduation-cap"></i>
+            <span>SMA King <span style="color: var(--accent-color);">Restu</span></span>
+          </div>
+          <p class="footer-slogan">"Membangun generasi cerdas, kreatif, dan berkarakter melalui pendidikan vokasi berbasis IT modern."</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-link" aria-label="Youtube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <!-- Kolom 2: Tautan Penting -->
+        <div class="footer-col">
+          <h3>Link Cepat</h3>
+          <ul class="footer-links">
+            <li><a href="#home">Beranda Utama</a></li>
+            <li><a href="#profile">Profil Sekolah</a></li>
+            <li><a href="#majors">Kompetensi Keahlian</a></li>
+            <li><a href="#news">Berita Terkini</a></li>
+            <li><a href="#ppdb">Pendaftaran PPDB</a></li>
+          </ul>
+        </div>
+
+        <!-- Kolom 3: Kontak -->
+        <div class="footer-col">
+          <h3>Kontak Sekolah</h3>
+          <ul class="footer-contact-list">
+            <li><i class="fas fa-map-marker-alt"></i> Kebayoran Baru, Jakarta Selatan, Indonesia</li>
+            <li><i class="fas fa-phone-alt"></i> +62 21 8900 1234</li>
+            <li><i class="fas fa-envelope"></i> info@smakingrestu.sch.id</li>
+          </ul>
+        </div>
+
+        <!-- Kolom 4: Newsletter -->
+        <div class="footer-col footer-newsletter">
+          <h3>Berlangganan Newsletter</h3>
+          <p>Dapatkan update mingguan berita sekolah dan informasi menarik seputar teknologi vokasi.</p>
+          <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Terima kasih telah berlangganan newsletter kami!'); this.reset();">
+            <input type="email" placeholder="Alamat email Anda..." required aria-label="Newsletter Email">
+            <button type="submit" aria-label="Berlangganan"><i class="fas fa-paper-plane"></i></button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Bottom Footer -->
+      <div class="footer-bottom">
+        <div class="footer-copy">
+          &copy; 2026 <span>SMA King Restu</span>. Hak Cipta Dilindungi Undang-Undang.
+        </div>
+        <div class="footer-dev">
+          Designed with <i class="fas fa-heart" style="color: #EF4444;"></i> for Indonesian Education
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       BACK TO TOP BUTTON
+       ========================================================================== -->
+  <div id="back-to-top" aria-label="Back to Top">
+    <i class="fas fa-arrow-up"></i>
+  </div>
+
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+</body>
+</html>
